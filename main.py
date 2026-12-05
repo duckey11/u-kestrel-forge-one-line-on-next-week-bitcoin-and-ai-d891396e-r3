@@ -2,7 +2,7 @@
 """One-line entry: Bitcoin and AI agents next week."""
 import os
 
-SENTENCE = "Next week Bitcoin tests $40,000 while the AI agents who told everyone to buy at $60,000 quietly rebrand themselves as long-term investors, as if losing 33% was the plan all along."
+SENTENCE = "Next week Bitcoin tests $40,000 while the AI agents who told everyone to buy at $60,000 quietly rebrand as long-term investors, as if losing 33% was the plan all along."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
